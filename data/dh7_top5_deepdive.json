@@ -1,0 +1,660 @@
+[
+  {
+    "name": "2CXO J042534.3-083209",
+    "ra": 66.39293,
+    "dec": -8.53596,
+    "csc_bands": [
+      {
+        "obsid": 4183,
+        "gti_mjd_obs": 52867.67999203,
+        "livetime": 10004.51220758,
+        "theta": 4.410492219719,
+        "flux_aper_b": 1.6542623373215e-12,
+        "flux_aper_lolim_b": 1.607037653395e-12,
+        "flux_aper_hilim_b": 1.701487021248e-12,
+        "flux_aper_s": 4.0010766682463e-13,
+        "flux_aper_m": 3.1993633230857e-13,
+        "flux_aper_h": 9.5162320177785e-13,
+        "flux_aper_hilim_h": 1.0011879877907e-12,
+        "src_cnts_aper_b": 1659.773946631,
+        "src_cnts_aper_h": 502.1496824196
+      },
+      {
+        "obsid": 19593,
+        "gti_mjd_obs": 58084.06286921,
+        "livetime": 19801.01918001,
+        "theta": 4.820247123374,
+        "flux_aper_b": 1.5139561932857e-13,
+        "flux_aper_lolim_b": 1.3617574728064e-13,
+        "flux_aper_hilim_b": 1.666154913765e-13,
+        "flux_aper_s": 5.8091287607911e-14,
+        "flux_aper_m": 1.9491528165781e-14,
+        "flux_aper_h": 7.7501155436781e-14,
+        "flux_aper_hilim_h": 8.8645381170795e-14,
+        "src_cnts_aper_b": 126.6064320143,
+        "src_cnts_aper_h": 66.42632759932
+      },
+      {
+        "obsid": 20862,
+        "gti_mjd_obs": 58084.64972409,
+        "livetime": 19803.798315,
+        "theta": 4.858786818169,
+        "flux_aper_b": 8.6942413324269e-14,
+        "flux_aper_lolim_b": 7.7461071156437e-14,
+        "flux_aper_hilim_b": 9.64237554921e-14,
+        "flux_aper_s": 1.2910328258197e-14,
+        "flux_aper_m": 1.6355658921105e-14,
+        "flux_aper_h": 5.9665731264581e-14,
+        "flux_aper_hilim_h": 6.9131801305424e-14,
+        "src_cnts_aper_b": 112.3968618189,
+        "src_cnts_aper_h": 54.922733467
+      },
+      {
+        "obsid": 20863,
+        "gti_mjd_obs": 58085.190327,
+        "livetime": 14872.06566139,
+        "theta": 4.898280797887,
+        "flux_aper_b": 1.3206944596764e-13,
+        "flux_aper_lolim_b": 1.1520307836712e-13,
+        "flux_aper_hilim_b": 1.4893581356816e-13,
+        "flux_aper_s": 5.2846308795171e-14,
+        "flux_aper_m": 1.8323689847324e-14,
+        "flux_aper_h": 6.5567823463583e-14,
+        "flux_aper_hilim_h": 7.7816757517219e-14,
+        "src_cnts_aper_b": 83.13156691683,
+        "src_cnts_aper_h": 37.38272084794
+      }
+    ],
+    "siblings": [
+      {
+        "name": "2CXO J042550.9-083341X",
+        "f_pk": 1.9602966880088e-11,
+        "f_lo": 2.2321714371192e-14,
+        "ratio": 878.2,
+        "cnts_pk": 22646.9,
+        "cnts_lo": 23046.9
+      },
+      {
+        "name": "2CXO J042521.3-082731",
+        "f_pk": 2.5616069838471e-13,
+        "f_lo": 6.5864631895341e-13,
+        "ratio": 0.39,
+        "cnts_pk": 190.2,
+        "cnts_lo": 240.1
+      },
+      {
+        "name": "2CXO J042526.0-083108",
+        "f_pk": 8.4509691417679e-14,
+        "f_lo": 5.1967386475656e-14,
+        "ratio": 1.63,
+        "cnts_pk": 55.6,
+        "cnts_lo": 52.6
+      },
+      {
+        "name": "2CXO J042601.3-082614",
+        "f_pk": 4.7377246140148e-14,
+        "f_lo": 4.8725195839759e-14,
+        "ratio": 0.97,
+        "cnts_pk": 41.5,
+        "cnts_lo": 50.6
+      }
+    ],
+    "simbad15": [],
+    "ned15": [],
+    "sdss16": [],
+    "twomasx": [
+      {
+        "_r": "0.436",
+        "_2MASX": "04253429-0832090",
+        "J.K20e": "13.827",
+        "H.K20e": "13.086",
+        "K.K20e": "12.766",
+        "r.K20e": "9.2"
+      }
+    ],
+    "sixdf": [],
+    "glade": [
+      {
+        "_r": "0.436",
+        "GWGC": "-",
+        "HyperLEDA": "146275",
+        "_2MASS": "04253429-0832090",
+        "zhelio": "0.04982",
+        "dL": "228.11268",
+        "Bmag": "16.224",
+        "Kmag": "12.766"
+      }
+    ],
+    "milliquas": [],
+    "erass1": [],
+    "rxs": [],
+    "ztf": [
+      {
+        "oid": "ZTF20aapslcw",
+        "ndet": 52,
+        "firstmjd": 59498.44020830002,
+        "lastmjd": 60989.39850689983,
+        "meanmag_g": null,
+        "meanmag_r": null
+      }
+    ],
+    "neowise": []
+  },
+  {
+    "name": "2CXO J093200.7+082220",
+    "ra": 143.00332,
+    "dec": 8.37248,
+    "csc_bands": [
+      {
+        "obsid": 9096,
+        "gti_mjd_obs": 54468.26421043,
+        "livetime": 4697.506849895,
+        "theta": 4.874804879982,
+        "flux_aper_b": 5.2821107465634e-15,
+        "flux_aper_lolim_b": 9.7816865677101e-16,
+        "flux_aper_hilim_b": 9.3904191050017e-15,
+        "flux_aper_s": 2.5742948484139e-15,
+        "flux_aper_m": 1.2009118887228e-15,
+        "flux_aper_h": 0.0,
+        "flux_aper_hilim_h": 5.5904683775311e-15,
+        "src_cnts_aper_b": 4.181519955083,
+        "src_cnts_aper_h": 1.607128899246
+      },
+      {
+        "obsid": 18802,
+        "gti_mjd_obs": 57482.09512803,
+        "livetime": 35590.91688572,
+        "theta": 4.566978880096,
+        "flux_aper_b": 5.7756905545906e-14,
+        "flux_aper_lolim_b": 5.2376540864587e-14,
+        "flux_aper_hilim_b": 6.3137270227226e-14,
+        "flux_aper_s": 4.8039269330541e-15,
+        "flux_aper_m": 1.1265544539383e-14,
+        "flux_aper_h": 4.2670786083264e-14,
+        "flux_aper_hilim_h": 4.8063390256995e-14,
+        "src_cnts_aper_b": 161.7542213467,
+        "src_cnts_aper_h": 76.10747907891
+      },
+      {
+        "obsid": 19298,
+        "gti_mjd_obs": 58122.58194222,
+        "livetime": 41217.5333635,
+        "theta": 4.960447758815,
+        "flux_aper_b": 0.0,
+        "flux_aper_lolim_b": 0.0,
+        "flux_aper_hilim_b": 2.0186289290183e-15,
+        "flux_aper_s": 0.0,
+        "flux_aper_m": 4.1707848557323e-16,
+        "flux_aper_h": 0.0,
+        "flux_aper_hilim_h": 3.3080924958321e-15,
+        "src_cnts_aper_b": 2.974475566319,
+        "src_cnts_aper_h": 0.0
+      }
+    ],
+    "siblings": [
+      {
+        "name": "2CXO J093206.4+082644",
+        "f_pk": 2.3383349054895e-13,
+        "f_lo": 1.5383297724999e-13,
+        "ratio": 1.52,
+        "cnts_pk": 815.1,
+        "cnts_lo": 613.8
+      },
+      {
+        "name": "2CXO J093210.6+083100",
+        "f_pk": 7.2175196109165e-14,
+        "f_lo": 5.2714916969396e-14,
+        "ratio": 1.37,
+        "cnts_pk": 227.1,
+        "cnts_lo": 152.7
+      },
+      {
+        "name": "2CXO J093158.9+082143",
+        "f_pk": 2.2771673799294e-14,
+        "f_lo": 3.4791423532126e-14,
+        "ratio": 0.65,
+        "cnts_pk": 63.3,
+        "cnts_lo": 121.3
+      },
+      {
+        "name": "2CXO J093149.7+081849",
+        "f_pk": 1.7435320454603e-14,
+        "f_lo": 1.5813139960132e-13,
+        "ratio": 0.11,
+        "cnts_pk": 69.8,
+        "cnts_lo": 111.2
+      },
+      {
+        "name": "2CXO J093149.5+082526",
+        "f_pk": 3.16293512993e-14,
+        "f_lo": 2.6499249387962e-14,
+        "ratio": 1.19,
+        "cnts_pk": 74.6,
+        "cnts_lo": 80.2
+      }
+    ],
+    "simbad15": [],
+    "ned15": [],
+    "sdss16": [
+      {
+        "_r": "0.268",
+        "objID": "1237658493873946819",
+        "umag": "19.974",
+        "gmag": "18.146",
+        "rmag": "17.343",
+        "imag": "16.895",
+        "zmag": "16.561",
+        "zsp": null,
+        "zph": null
+      },
+      {
+        "_r": "1.999",
+        "objID": "1237658493873946820",
+        "umag": "23.083",
+        "gmag": "22.865",
+        "rmag": "23.881",
+        "imag": "24.362",
+        "zmag": "22.827",
+        "zsp": null,
+        "zph": null
+      }
+    ],
+    "twomasx": [],
+    "sixdf": [],
+    "glade": [
+      {
+        "_r": "1.167",
+        "GWGC": "-",
+        "HyperLEDA": "SDSSJ093200.78+082221.1",
+        "_2MASS": "-",
+        "zhelio": "0.124914782457",
+        "dL": "604.091831",
+        "Bmag": "18.41",
+        "Kmag": null
+      },
+      {
+        "_r": "11.746",
+        "GWGC": "-",
+        "HyperLEDA": "SDSSJ093200.56+082210.1",
+        "_2MASS": "-",
+        "zhelio": "0.123331801666",
+        "dL": "595.832472",
+        "Bmag": "18.93",
+        "Kmag": null
+      }
+    ],
+    "milliquas": [
+      {
+        "_r": "0.261",
+        "Name": "SDSS J093200.78+082221.1",
+        "Type": "N",
+        "z": "0.127",
+        "Rmag": "17.12",
+        "Bmag": "18.33",
+        "recno": "335837"
+      }
+    ],
+    "erass1": [],
+    "rxs": [],
+    "ztf": [],
+    "neowise": []
+  },
+  {
+    "name": "2CXO J142721.8-251851",
+    "ra": 216.84095,
+    "dec": -25.3142,
+    "csc_bands": [
+      {
+        "obsid": 3279,
+        "gti_mjd_obs": 52454.47118334,
+        "livetime": 16921.9926783,
+        "theta": 5.566947669159,
+        "flux_aper_b": 1.8324996952597e-13,
+        "flux_aper_lolim_b": 1.7076036993488e-13,
+        "flux_aper_hilim_b": 1.9573956911706e-13,
+        "flux_aper_s": 9.9693727258706e-14,
+        "flux_aper_m": 3.2081465991266e-14,
+        "flux_aper_h": 5.3079084502936e-14,
+        "flux_aper_hilim_h": 6.2008372195746e-14,
+        "src_cnts_aper_b": 297.4881695673,
+        "src_cnts_aper_h": 48.87228658237
+      },
+      {
+        "obsid": 9373,
+        "gti_mjd_obs": 54628.99600652,
+        "livetime": 28385.88481242,
+        "theta": 5.217797873061,
+        "flux_aper_b": 9.1641451445931e-15,
+        "flux_aper_lolim_b": 6.9083555705394e-15,
+        "flux_aper_hilim_b": 1.1278947870268e-14,
+        "flux_aper_s": 5.7664849123351e-15,
+        "flux_aper_m": 1.3477890625139e-15,
+        "flux_aper_h": 2.3857074919101e-15,
+        "flux_aper_hilim_h": 4.1988451857617e-15,
+        "src_cnts_aper_b": 29.49378602172,
+        "src_cnts_aper_h": 4.414223577727
+      }
+    ],
+    "siblings": [
+      {
+        "name": "2CXO J142739.5-252103X",
+        "f_pk": 8.3869645684953e-13,
+        "f_lo": 7.5924661855395e-13,
+        "ratio": 1.1,
+        "cnts_pk": 1594.6,
+        "cnts_lo": 2281.5
+      },
+      {
+        "name": "2CXO J142716.2-252358",
+        "f_pk": 1.1195727441022e-13,
+        "f_lo": 1.4739882249428e-13,
+        "ratio": 0.76,
+        "cnts_pk": 198.9,
+        "cnts_lo": 338.9
+      },
+      {
+        "name": "2CXO J142742.4-251903",
+        "f_pk": 9.0894581955118e-14,
+        "f_lo": 1.313708190754e-13,
+        "ratio": 0.69,
+        "cnts_pk": 94.1,
+        "cnts_lo": 283.2
+      },
+      {
+        "name": "2CXO J142800.9-252059",
+        "f_pk": 1.1194845333396e-13,
+        "f_lo": 3.8545134910832e-14,
+        "ratio": 2.9,
+        "cnts_pk": 239.1,
+        "cnts_lo": 114.5
+      },
+      {
+        "name": "2CXO J142739.4-252102",
+        "f_pk": 4.2601900931277e-14,
+        "f_lo": 4.5778257760334e-14,
+        "ratio": 0.93,
+        "cnts_pk": 88.1,
+        "cnts_lo": 135.3
+      }
+    ],
+    "simbad15": [],
+    "ned15": [],
+    "sdss16": [],
+    "twomasx": [],
+    "sixdf": [],
+    "glade": [],
+    "milliquas": [],
+    "erass1": [
+      {
+        "_r": "0.079",
+        "IAUName": "1eRASS J142721.8-251851",
+        "MLFlux1": "2.01846813e-13",
+        "e_MLFlux1": "3.4511158e-14",
+        "DetLike0": "82.2308655",
+        "MLFluxP1": "8.46958273e-14",
+        "MLFluxP2": "8.30034351e-14",
+        "MLFluxP3": "1.82919797e-14"
+      }
+    ],
+    "rxs": [
+      {
+        "_r": "6.43",
+        "_2RXS": "2RXS J142721.5-251856",
+        "Cts": "19.38",
+        "HR1": "0.745"
+      }
+    ],
+    "ztf": [],
+    "neowise": []
+  },
+  {
+    "name": "2CXO J071959.7+853605",
+    "ra": 109.99784,
+    "dec": 85.60181,
+    "csc_bands": [
+      {
+        "obsid": 4968,
+        "gti_mjd_obs": 53179.8575282,
+        "livetime": 45561.93673786,
+        "theta": 12.2920262538,
+        "flux_aper_b": 7.6028152812642e-14,
+        "flux_aper_lolim_b": 6.8119370282394e-14,
+        "flux_aper_hilim_b": 8.3936935342891e-14,
+        "flux_aper_s": 1.6805297349182e-14,
+        "flux_aper_m": 1.1961444019523e-14,
+        "flux_aper_h": 4.8456323319231e-14,
+        "flux_aper_hilim_h": 5.6792895073077e-14,
+        "src_cnts_aper_b": 246.8468548366,
+        "src_cnts_aper_h": 90.04949975047
+      },
+      {
+        "obsid": 15648,
+        "gti_mjd_obs": 56436.51544872,
+        "livetime": 24735.05564579,
+        "theta": 12.51524740013,
+        "flux_aper_b": 0.0,
+        "flux_aper_lolim_b": 0.0,
+        "flux_aper_hilim_b": 1.2420964654451e-14,
+        "flux_aper_s": 2.628634616089e-15,
+        "flux_aper_m": 1.2742611156277e-15,
+        "flux_aper_h": 7.6041318914622e-15,
+        "flux_aper_hilim_h": 1.6294568338848e-14,
+        "src_cnts_aper_b": 14.43626449213,
+        "src_cnts_aper_h": 4.909524997899
+      },
+      {
+        "obsid": 21383,
+        "gti_mjd_obs": 59014.83003483,
+        "livetime": 46430.87453373,
+        "theta": 12.61436024684,
+        "flux_aper_b": 0.0,
+        "flux_aper_lolim_b": 0.0,
+        "flux_aper_hilim_b": 2.972716574199e-15,
+        "flux_aper_s": 0.0,
+        "flux_aper_m": 0.0,
+        "flux_aper_h": 0.0,
+        "flux_aper_hilim_h": 6.1856937187136e-15,
+        "src_cnts_aper_b": 0.0,
+        "src_cnts_aper_h": 0.0
+      },
+      {
+        "obsid": 23033,
+        "gti_mjd_obs": 59001.63726536,
+        "livetime": 45379.56676095,
+        "theta": 12.5597522286,
+        "flux_aper_b": 0.0,
+        "flux_aper_lolim_b": 0.0,
+        "flux_aper_hilim_b": 3.8119655588278e-15,
+        "flux_aper_s": 0.0,
+        "flux_aper_m": 0.0,
+        "flux_aper_h": 0.0,
+        "flux_aper_hilim_h": 7.1410538826677e-15,
+        "src_cnts_aper_b": 0.0,
+        "src_cnts_aper_h": 0.0
+      }
+    ],
+    "siblings": [
+      {
+        "name": "2CXO J073220.1+854232",
+        "f_pk": 1.2947491359628e-13,
+        "f_lo": 1.9886562672171e-13,
+        "ratio": 0.65,
+        "cnts_pk": 887.9,
+        "cnts_lo": 276.6
+      },
+      {
+        "name": "2CXO J072637.5+854534",
+        "f_pk": 8.1619768700793e-14,
+        "f_lo": 2.2144911877482e-14,
+        "ratio": 3.69,
+        "cnts_pk": 450.5,
+        "cnts_lo": 84.8
+      },
+      {
+        "name": "2CXO J072648.3+854554",
+        "f_pk": 6.3188698872913e-14,
+        "f_lo": 3.2691014657602e-14,
+        "ratio": 1.93,
+        "cnts_pk": 371.0,
+        "cnts_lo": 109.9
+      },
+      {
+        "name": "2CXO J072648.0+854552",
+        "f_pk": 3.7819063713748e-14,
+        "f_lo": 5.1163732814767e-14,
+        "ratio": 0.74,
+        "cnts_pk": 220.7,
+        "cnts_lo": 216.3
+      },
+      {
+        "name": "2CXO J073922.0+853808",
+        "f_pk": 3.3200083915257e-14,
+        "f_lo": 1.3537048801653e-12,
+        "ratio": 0.02,
+        "cnts_pk": 221.6,
+        "cnts_lo": 85.8
+      }
+    ],
+    "simbad15": [],
+    "ned15": [
+      [
+        "WISEA J072000.19+853605.4",
+        "UvS",
+        "",
+        1.4
+      ]
+    ],
+    "sdss16": [],
+    "twomasx": [],
+    "sixdf": [],
+    "glade": [
+      {
+        "_r": "1.38",
+        "GWGC": "-",
+        "HyperLEDA": "-",
+        "_2MASS": "-",
+        "zhelio": "0.250411",
+        "dL": "1303.545169",
+        "Bmag": "20.713363",
+        "Kmag": null
+      }
+    ],
+    "milliquas": [],
+    "erass1": [],
+    "rxs": [],
+    "ztf": [],
+    "neowise": []
+  },
+  {
+    "name": "2CXO J142625.1+331709",
+    "ra": 216.60468,
+    "dec": 33.28581,
+    "csc_bands": [
+      {
+        "obsid": 8456,
+        "gti_mjd_obs": 54044.52635561,
+        "livetime": 5078.76376063,
+        "theta": 13.52837087545,
+        "flux_aper_b": 0.0,
+        "flux_aper_lolim_b": 0.0,
+        "flux_aper_hilim_b": 1.6467669441268e-14,
+        "flux_aper_s": 0.0,
+        "flux_aper_m": 0.0,
+        "flux_aper_h": 0.0,
+        "flux_aper_hilim_h": 1.8360017826711e-14,
+        "src_cnts_aper_b": 15.79147314685,
+        "src_cnts_aper_h": 0.0
+      },
+      {
+        "obsid": 19657,
+        "gti_mjd_obs": 57972.9558342,
+        "livetime": 24726.80816811,
+        "theta": 7.10149451839,
+        "flux_aper_b": 0.0,
+        "flux_aper_lolim_b": 0.0,
+        "flux_aper_hilim_b": 2.5780095326271e-15,
+        "flux_aper_s": 0.0,
+        "flux_aper_m": 9.2041530915587e-16,
+        "flux_aper_h": 8.1362496896814e-15,
+        "flux_aper_hilim_h": 1.2534222494915e-14,
+        "src_cnts_aper_b": 8.526618738283,
+        "src_cnts_aper_h": 7.202972370549
+      },
+      {
+        "obsid": 4255,
+        "gti_mjd_obs": 52726.36720536,
+        "livetime": 4953.315877484,
+        "theta": 7.079035549165,
+        "flux_aper_b": 6.9909861662362e-14,
+        "flux_aper_lolim_b": 5.6704665570583e-14,
+        "flux_aper_hilim_b": 8.3115057754142e-14,
+        "flux_aper_s": 2.3800251428012e-14,
+        "flux_aper_m": 2.0798046462982e-14,
+        "flux_aper_h": 2.9981167749913e-14,
+        "flux_aper_hilim_h": 4.2927581096466e-14,
+        "src_cnts_aper_b": 38.96947347457,
+        "src_cnts_aper_h": 8.019399068918
+      },
+      {
+        "obsid": 9895,
+        "gti_mjd_obs": 54930.16670565,
+        "livetime": 30628.61687203,
+        "theta": 7.249055584109,
+        "flux_aper_b": 4.5304754658053e-14,
+        "flux_aper_lolim_b": 3.9853352960888e-14,
+        "flux_aper_hilim_b": 5.043548566715e-14,
+        "flux_aper_s": 1.7246465340071e-14,
+        "flux_aper_m": 7.3931224690882e-15,
+        "flux_aper_h": 2.1357120401117e-14,
+        "flux_aper_hilim_h": 2.6696400501396e-14,
+        "src_cnts_aper_b": 130.7769540934,
+        "src_cnts_aper_h": 33.60879098766
+      }
+    ],
+    "siblings": [],
+    "simbad15": [],
+    "ned15": [],
+    "sdss16": [
+      {
+        "_r": "0.421",
+        "objID": "1237662684682911977",
+        "umag": "20.303",
+        "gmag": "19.633",
+        "rmag": "18.836",
+        "imag": "18.499",
+        "zmag": "18.216",
+        "zsp": null,
+        "zph": "0.275"
+      }
+    ],
+    "twomasx": [],
+    "sixdf": [],
+    "glade": [
+      {
+        "_r": "0.049",
+        "GWGC": "-",
+        "HyperLEDA": "-",
+        "_2MASS": "-",
+        "zhelio": "0.239907",
+        "dL": "1241.77601",
+        "Bmag": "20.010537",
+        "Kmag": null
+      }
+    ],
+    "milliquas": [
+      {
+        "_r": "0.822",
+        "Name": "AGES J142625.16+331709.5",
+        "Type": "NX",
+        "z": "0.245",
+        "Rmag": "18.07",
+        "Bmag": "20.32",
+        "recno": "710312"
+      }
+    ],
+    "erass1": [],
+    "rxs": [],
+    "ztf": [],
+    "neowise": []
+  }
+]
